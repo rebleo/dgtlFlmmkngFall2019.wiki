@@ -1,9 +1,8 @@
 ##### Tuesday August 27
-* Intro to Course, Class & Instructor
-* Review Syllabus
+* Attendance
+* Introductions
+* Syllabus Review
 * Persistence of Vision: Intro to Film
-
-###### In Class:
 * Setup Github + Vimeo Accounts
 Exercise: Posting a link and image to the Wiki.
 
