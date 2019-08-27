@@ -6,6 +6,7 @@
 * Setup Github + Vimeo Accounts
 Exercise: Posting a link and image to the Wiki.
 
+
 ***
 ###### Assignment:
 * **Buy an SD card** + bring it to class next week!
