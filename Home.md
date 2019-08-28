@@ -3,7 +3,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Rebecca![](http://oldobjectsnewideas.com/reb.jpg)
 * Sabeha
 * Joy Anne
-* Evan Anggono![](https://unsplash.com/photos/YJq3TJb3qRA)
+* Evan Anggono
 * Zainub
 * Xavier
 * Stephany
