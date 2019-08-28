@@ -15,7 +15,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Ve Chuanwei
 * Randolf
 * Isabel
-* Tsering
+* Tsering😎
 * Anjum
 * Timothy
 * Joshua
