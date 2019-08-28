@@ -12,7 +12,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Kyaw
 * May
 * Seoyeon
-* Ve Chuanwei
+* Ve
 * Randolf
 * Isabel
 * Tsering😎
