@@ -15,6 +15,6 @@ Exercise: Posting a link and image to the Wiki.
 * If you have one, bring your DSLR w/ SD card to class next week.
 
 ###### Student Work:
-* student 1
+* [student 1](http://www.google.com)
 * student 2
 * Rebecca 
