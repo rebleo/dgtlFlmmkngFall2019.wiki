@@ -5,6 +5,7 @@
 * Persistence of Vision: Intro to Film
 * Setup Github + Vimeo Accounts
 Exercise: Posting a link and image to the Wiki.
+* [Class 01 Notes](https://github.com/rebleo/dgtlFlmmkngFall2019/blob/master/week01.pdf)
 
 
 ***
