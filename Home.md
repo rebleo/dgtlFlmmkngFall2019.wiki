@@ -9,7 +9,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Stephany
 * Diana
 * Tovah
-* Kyaw
+* Kyaw😶
 * May
 * Seoyeon
 * Ve ☺︎
