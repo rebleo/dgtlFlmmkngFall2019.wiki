@@ -20,7 +20,7 @@
 ###### Project 1:
 Project 1 is a THREE CHANNEL VIDEO. How can you create an interesting installation with three different videos playing either sequentially or at the same time? Each shot should be about 30 seconds long.
 
-Think of it as a visual essay. Each video is its own paragraph.
+Think of it as a visual essay. Each video is its own paragraph. What does each one say?
 
 The camera must be entirely still  and you must use a tripod to shoot - if you do not your project will be deducted one letter grade. 
 
