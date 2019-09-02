@@ -27,6 +27,7 @@ The camera must be entirely still  and you must use a tripod to shoot - if you d
 There will be very little editing required, but you will need to know and exercise the video schedule + workflow: 
 reserving a camera + tripod, DSLR shooting, uploading from your SD card, importing footage into Adobe Premiere, cutting your video + sound channels + exporting your finished .mp4 files as 1920 x 1080 with Adobe Premiere. 
 
+***
 ###### Assignment:
 * Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 1 - 20 (pages 1 - 12 in the pdf). **Come to class prepared to discuss the readings**.
 * Shoot your video footage for Project 1. Come to class ready with your SD card to upload + work on your project. 
