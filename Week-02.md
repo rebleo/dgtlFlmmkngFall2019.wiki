@@ -18,6 +18,9 @@
   * [Insert Edits](https://www.lynda.com/Premiere-Pro-tutorials/Performing-insert-edits-build-sequence/585268/619848-4.html)
 ***
 ###### Assignment:
+* Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 1 - 20 (pages 1 - 12 in the pdf). **Come to class prepared to discuss the readings**.
+* Shoot your video footage for Project 1. Come to class ready with your SD card to upload + work on your project. 
+**Project 1 critique  will be due at the beginning of class on Tuesday the 17th
 
 
 ###### Student Work:
