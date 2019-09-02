@@ -1,8 +1,8 @@
 ##### Tuesday September 3
 * Attendance
-* Discuss Reading - Amanda Hess 
 * Intro to Making Video w/ a DSLR
 * Exercise: Shooting w/ a DSLR 
+* Discuss Reading - Amanda Hess 
 * Kuleshov Effect
 * Intro to Adobe Premiere
 
