@@ -15,7 +15,3 @@ Exercise: Posting a link and image to the Wiki.
 * Read: [Silent Film Returns - on Social Media](https://www.nytimes.com/2017/09/13/movies/silent-film-youtube-videos.html) - Amanda Hess, 2017. Be prepared to discuss the reading in class next week. 
 * If you have one, bring your DSLR w/ SD card AND MANUAL to class next week.
 
-###### Student Work:
-* [student 1](http://www.google.com)
-* student 2
-* Rebecca 
