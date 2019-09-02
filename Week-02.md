@@ -4,6 +4,7 @@
 * Intro to Making Video w/ a DSLR
 * Exercise: Shooting w/ a DSLR 
 * Kuleshov Effect
+* Intro to Adobe Premiere
 
 ***
 ###### Assignment:
