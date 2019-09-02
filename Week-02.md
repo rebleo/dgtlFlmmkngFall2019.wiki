@@ -20,10 +20,14 @@
 ###### Assignment:
 * Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 1 - 20 (pages 1 - 12 in the pdf). **Come to class prepared to discuss the readings**.
 * Shoot your video footage for Project 1. Come to class ready with your SD card to upload + work on your project. 
-**Project 1 critique  will be due at the beginning of class on Tuesday the 17th
 
 
-###### Student Work:
-* [student 1](http://www.google.com)
-* student 2
-* Rebecca 
+###### Project 1:
+* Project 1 is a THREE CHANNEL VIDEO. How can you create an interesting installation with three different videos playing either sequentially or at the same time? Each shot should be about 30 seconds long.
+
+Think of it as a visual essay. Each video is its own paragraph.
+
+The camera must be entirely still  and you must use a tripod to shoot - if you do not your project will be deducted one letter grade. 
+
+There will be very little editing required, but you will need to know and exercise the video schedule + workflow: 
+reserving a camera + tripod, DSLR shooting, uploading from your SD card, importing footage into Adobe Premiere, cutting your video + sound channels + exporting your finished .mp4 files as 1920 x 1080 with Adobe Premiere. 
