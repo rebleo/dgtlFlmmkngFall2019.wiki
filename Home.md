@@ -13,7 +13,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Tovah
 * Kyaw😶
 * May
-* Seoyeon
+* Sally👊
 * Ve ☺︎
 * Randolf
 * Isabel
