@@ -10,6 +10,7 @@
 ***
 * [Klapper Digital Imaging Lab](http://artdept.qc.cuny.edu/klapper-digital-printing-lab/)
 * [Nikon 3200 Manual](http://cdn-10.nikon-cdn.com/pdf/manuals/dslr/D3200_EN.pdf)
+* [Canon T3 Manual](http://gdlp01.c-wss.com/gds/0/0300004730/02/eosrt3-eos1100d-im2-c-en.pdf)
 * [Depth of Field + Lens Equivalents](https://vimeo.com/152218675)
 * [Frame Rate vs. Shutter Speed](https://vimeo.com/blog/post/frame-rate-vs-shutter-speed-setting-the-record-str)
 * Lynda - Intro to Adobe Premiere
