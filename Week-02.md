@@ -3,7 +3,8 @@
 * Intro to Making Video w/ a DSLR
 * Exercise: Shooting w/ a DSLR 
 * Discuss Reading - Amanda Hess 
-* Intro to Montage - the Kuleshov Effect 
+* the Kuleshov Effect - Intro to Montage
+* Intro to Project 1
 * Intro to Adobe Premiere
 
 ***
