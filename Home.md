@@ -20,4 +20,4 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Tsering😎
 * Anjum
 * Timothy
-* Joshua
+* Joshua 🌌
