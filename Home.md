@@ -8,6 +8,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Xavier
 * Stephany
 * Diana
+       ![](https://ibb.co/GQX7XdK)
 * Tovah
 * Kyaw😶
 * May
