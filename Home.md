@@ -4,7 +4,7 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Sabeha
 * Joy ❀
 * Evan Anggono
-* Zainub
+* Zainub ⭐
 * Xavier
 * Stephany
 * Diana
