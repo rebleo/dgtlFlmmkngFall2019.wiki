@@ -5,7 +5,8 @@
 * Intro to Narrative Film Editing 
 
 ***
-##### Resources:
-* [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
+
 ##### Assignment:
-* 
+* Log into your Lynda Account via the [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
+* Download all the project files from the following tutorial: [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/)
+* Come to class next week with all the files on an external drive
