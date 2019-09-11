@@ -14,6 +14,8 @@
   * [3 point edits](https://www.lynda.com/Premiere-Pro-tutorials/Overwriting-broll-performing-three-point-edits/585268/619851-4.html)
 
 ###### Assignment:
+* Log into your Lynda Account via the [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
+* Download all the project files from the following tutorial
 * [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/)
   * Chapter 2.3 Editing for Continuity - 180 Degree Rule
   * Chapter 3.1 - Assembling a Rough Cut
