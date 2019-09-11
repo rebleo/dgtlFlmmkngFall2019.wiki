@@ -6,6 +6,6 @@
 
 ***
 ##### Resources:
-[Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
+* [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
 ##### Assignment:
 * 
