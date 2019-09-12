@@ -17,7 +17,6 @@ Welcome to the dgtlFlmmkngFall2019 wiki!
 * Sally👊
 * Ve ☺︎
 * Randolf
-* Isabel
 * Tsering😎
 * Anjum
 * Timothy
