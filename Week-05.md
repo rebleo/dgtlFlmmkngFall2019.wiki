@@ -1,6 +1,5 @@
 ##### Tuesday September 24
 * No class October 1 + 8 !!
-* Discuss Readings
 * Screening: Narrative Filmmaking - Scripting, Continuity + Shooting for the Edit
 * Screening: Hitchcock's Classic Narrative Editing Techniques
 * Studio: Narrative Editing w/ the Lynda Tutorial
