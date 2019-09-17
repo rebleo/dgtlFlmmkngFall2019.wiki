@@ -4,6 +4,7 @@
 * Screening: Cinematography 
 * Storyboards
 * Studio: Narrative Editing w/ the Lynda Tutorial
+* Intro to Project 2
 
 
 ##### Resources:
