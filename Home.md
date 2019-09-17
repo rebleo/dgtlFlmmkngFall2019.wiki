@@ -1,4 +1,5 @@
-Welcome to the dgtlFlmmkngFall2019 wiki!
+theClass = ["Sabeha", "Joy ❀", "* Evan", "Zainub ⭐", "Xavier","Stephany","Diana", "Tovah", "Juan", "Kyaw😶", "May", "Sally👊", "Ve ☺︎", "Randolf", "Tsering😎", "Timothy", "Joshua 🌌"]
+
 ### Students:
 * Sabeha
 * Joy ❀
