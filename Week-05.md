@@ -21,3 +21,4 @@
   * Chapter 3.1 - Assembling a Rough Cut
   * Chapter 3.2 - Cutting on Action
   * Chapter 3.5 - Detailed Dialogue Editing 
+* Export your final Coffee edit + be prepared to screen + critique in our next class.
