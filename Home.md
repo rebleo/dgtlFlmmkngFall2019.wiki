@@ -1,6 +1,5 @@
 Welcome to the dgtlFlmmkngFall2019 wiki!
 ### Students:
-* Rebecca![](http://oldobjectsnewideas.com/reb.jpg)
 * Sabeha
 * Joy ❀
 * Evan Anggono
