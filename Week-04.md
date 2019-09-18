@@ -1,8 +1,8 @@
 ##### Tuesday September 17
 * Project 1 Critique
 * Discuss Murch Reading
-* Eisenstein 5 Methods of Montage
-* Intro to Narrative Filmmaking
+* Screening: Odessa Steps + Eisenstein 5 Methods of Montage
+* Screening: Atlanta S1E2 - Intro to Narrative Filmmaking
 * [Class Lecture Notes](https://github.com/rebleo/dgtlFlmmkngFall2019/blob/master/week04.pdf)
 ***
 
