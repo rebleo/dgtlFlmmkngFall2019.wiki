@@ -1,6 +1,6 @@
 ##### Tuesday September 24
 * No class October 1 + 8 !!
-* Project 1 Crit Part ii - Josh, May, Zainub, Kyaw, Joy + Sebha
+* Project 1 Crit Part ii - Josh, May, Zainub, Kyaw, Joy + Sebeha
 * Discuss HW
 * Screening: Hitchcock 
 * Studio: Narrative Editing w/ the Lynda Tutorial
