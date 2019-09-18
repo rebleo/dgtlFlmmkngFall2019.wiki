@@ -2,8 +2,8 @@
 * Project 1 Critique
 * Discuss Murch Reading
 * Eisenstein 5 Methods of Montage
-* Intro to Narrative Film Making
-
+* Intro to Narrative Filmmaking
+* [Class Lecture Notes](https://github.com/rebleo/dgtlFlmmkngFall2019/blob/master/week04.pdf)
 ***
 
 ##### Assignment:
