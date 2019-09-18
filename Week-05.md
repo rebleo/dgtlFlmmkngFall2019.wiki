@@ -2,7 +2,7 @@
 * No class October 1 + 8 !!
 * Project 1 Crit Part ii - Josh, May, Zainub, Kyaw, Joy + Sebha
 * Discuss HW
-* Screening: Cinematography 
+* Screening: Hitchcock 
 * Studio: Narrative Editing w/ the Lynda Tutorial
 * Intro to Project 2 (this is only bc we won't meet for two weeks + I want you to have that time to shoot if you want)
 
