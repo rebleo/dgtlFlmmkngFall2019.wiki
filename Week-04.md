@@ -13,5 +13,3 @@
 4. Come to class next week with all the files on an external drive + a pair of headphones
 
 ##### Student Work:
-* Rebecca
-* Tovah - [My project](https://docs.google.com/document/d/1o6xdXDAutEBryKaxXvj5dxRK_x0MT3x7G9QEetw6jMw/edit?usp=sharing)
