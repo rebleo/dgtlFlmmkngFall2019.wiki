@@ -13,3 +13,4 @@
 4. Come to class next week with all the files on an external drive + a pair of headphones
 
 ##### Student Work:
+* Rebecca
