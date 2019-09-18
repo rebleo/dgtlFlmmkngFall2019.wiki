@@ -4,7 +4,7 @@
 * Discuss HW
 * Screening: Cinematography 
 * Studio: Narrative Editing w/ the Lynda Tutorial
-* Intro to Project 2 (due to 
+* Intro to Project 2 (this is only bc we won't meet for two weeks + I want you to have that time to shoot if you want)
 
 ##### Resources:
 * Lynda
