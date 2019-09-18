@@ -1,11 +1,10 @@
 ##### Tuesday September 24
 * No class October 1 + 8 !!
+* Project 1 Crit Part ii - Josh, May, Zainub, Kyaw, Joy + Sebha
 * Discuss HW
 * Screening: Cinematography 
-* Storyboards
 * Studio: Narrative Editing w/ the Lynda Tutorial
-* Intro to Project 2
-
+* Intro to Project 2 (due to 
 
 ##### Resources:
 * Lynda
