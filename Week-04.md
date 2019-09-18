@@ -10,6 +10,6 @@
 1. While watching a NARRATIVE piece of tv/film this week, stop + notice the editing + camera movements. Take screen shots of a particular moment FRAME BY FRAME. Upload to a blog in sequence + [post a link by your name below](https://github.com/rebleo/dgtlFlmmkngFall2019/wiki/Week-04#student-work)
 2. Log into your Lynda Account via the [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
 3. Download all the exercise files from the following tutorial: [Narrative Scene Editing](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/)
-4. Come to class next week with all the files on an external drive
+4. Come to class next week with all the files on an external drive + a pair of headphones
 
 ##### Student Work:
