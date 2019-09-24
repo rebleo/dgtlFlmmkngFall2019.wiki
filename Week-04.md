@@ -15,5 +15,4 @@
 ##### Student Work:
 * [joy](https://docs.google.com/presentation/d/1affcCFlzhvBzycgVQofhCjQLfGYDfxEo6v6pg1wYv9c/edit?usp=sharing)
 * [Juan G.](https://docs.google.com/presentation/d/19Q-IC6a1zpTSnvkyQ2Q5xapwnbslIPTtBqLUqo02gqg/edit?usp=sharing)
-* [Evan A.](https://docs.google.com/presentation/d/17C3f9yHp4GLZ2PM83XUcNeXV2q0jQcmXAPNkbVWGvGc/edit?usp=sharing)
-***
+* [Tovah H.](https://docs.google.com/presentation/d/1SWyLvZfiTjhVdwTAsLA9SCe7duWb9bSTKzihDh_wsoA/edit#slide=id.g61daae1516_0_404=sharing)
