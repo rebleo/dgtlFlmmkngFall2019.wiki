@@ -13,4 +13,5 @@
 4. Come to class next week with all the files on an external drive + a pair of headphones
 
 ##### Student Work:
-[joy](https://docs.google.com/presentation/d/1affcCFlzhvBzycgVQofhCjQLfGYDfxEo6v6pg1wYv9c/edit?usp=sharing)
+*[joy](https://docs.google.com/presentation/d/1affcCFlzhvBzycgVQofhCjQLfGYDfxEo6v6pg1wYv9c/edit?usp=sharing)
+*[Juan G.](https://docs.google.com/presentation/d/19Q-IC6a1zpTSnvkyQ2Q5xapwnbslIPTtBqLUqo02gqg/edit?usp=sharing)
