@@ -16,8 +16,8 @@
 ###### Assignment:
 * Log into your Lynda Account via the [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
 * Download all the project files from the following tutorial
-* [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/)
-  * Chapter 2.3 Editing for Continuity - 180 Degree Rule
+* [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/) - You MUST do the following chapters - feel free to do more for your own edification
+  * Chapter 2 - Shot Selection
   * Chapter 3.1 - Assembling a Rough Cut
   * Chapter 3.2 - Cutting on Action
   * Chapter 3.5 - Detailed Dialogue Editing 
