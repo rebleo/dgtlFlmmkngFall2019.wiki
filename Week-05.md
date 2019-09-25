@@ -7,6 +7,7 @@
 * Intro to Project 2 (this is only bc we won't meet for two weeks + I want you to have that time to shoot if you want)
 
 ##### Resources:
+* [Hitchcock Editing Technique Notes](https://github.com/rebleo/dgtlFlmmkngFall2019/blob/master/week05.pdf)
 * Lynda
   * [Importing Card Based Media](https://www.lynda.com/Premiere-Pro-tutorials/Importing-card-based-media/585268/619842-4.html?autoplay=true)
   * [Making Subclips](https://www.lynda.com/Premiere-Pro-tutorials/Playing-marking-subclipping-shots-prepare-editing/585268/619846-4.html)
