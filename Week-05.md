@@ -16,7 +16,7 @@
 ###### Assignment:
 * Log into your Lynda Account via the [Queens College Lynda Sign-in Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
 * Download all the project files from the following tutorial
-* [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/) - You MUST do the following chapters - feel free to do more for your own edification
+* [Narrative Scene Editing Lynda Tutorial](https://www.linkedin.com/learning/premiere-pro-narrative-scene-editing/) - You MUST do the following chapters - feel free to do more for your own research + skill development
   * Chapter 2 - Shot Selection (approx 20min)
   * Chapter 3 - Dialogue Scene Building (approx 60min)
 * Export your final Coffee edit + be prepared to screen + critique in our next class.
