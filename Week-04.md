@@ -20,6 +20,6 @@
 * [May](https://docs.google.com/presentation/d/1DFCJz8dOJWL6l-WcuVGB6QtJ6m8BP6xAQRvzAtezDd8/edit?usp=sharing)
 * [Diana](https-//www.instagram.com/p/B2M5sa3hrFG/?) 
          (narration pic.docx)
-* [Evan A.](https://docs.google.com/presentation/d/17C3f9yHp4GLZ2PM83XUcNeXV2q0jQcmXAPNkbVWGvGc/edit?usp=sharing
+* [Evan A.](https://docs.google.com/presentation/d/17C3f9yHp4GLZ2PM83XUcNeXV2q0jQcmXAPNkbVWGvGc/edit?usp=sharing)
 
-*[Zainub(https://docs.google.com/presentation/d/11917uJnr4KXaxpjRZVIBt37sttfxBj7yeVTTlZPdL3M/edit#slide=id.g61dd2d9ca7_0_142)
+*[Zainub](https://docs.google.com/presentation/d/11917uJnr4KXaxpjRZVIBt37sttfxBj7yeVTTlZPdL3M/edit#slide=id.g61dd2d9ca7_0_142)
