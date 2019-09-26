@@ -23,4 +23,4 @@
 * [Evan A.](https://docs.google.com/presentation/d/17C3f9yHp4GLZ2PM83XUcNeXV2q0jQcmXAPNkbVWGvGc/edit?usp=sharing)
 * [Zainub](https://docs.google.com/presentation/d/11917uJnr4KXaxpjRZVIBt37sttfxBj7yeVTTlZPdL3M/edit#slide=id.g61dd2d9ca7_0_142)
 * [Kyaw Htet](https://docs.google.com/presentation/d/1u8WvXBPcXvVAo-YDCN2zIsRHVNjyVhkz5ULVNYE5HLA/edit?usp=sharing)
-* [Tsering Pemba] (https://docs.google.com/presentation/d/1r_tDu5zlnWWLdj7TeH1Hw6Cum7ywLXdRVzOuw0-9YTA/edit?usp=sharing)
+* [Tsering Pemba](https://docs.google.com/presentation/d/1r_tDu5zlnWWLdj7TeH1Hw6Cum7ywLXdRVzOuw0-9YTA/edit?usp=sharing)
