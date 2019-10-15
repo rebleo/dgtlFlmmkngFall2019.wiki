@@ -1,8 +1,6 @@
 ##### Tuesday October 15
 * Coffee Studio
 * Screen + Discuss How's the Coffee Edits
-* Screening: Cinematography 
-
 
 ##### Project 2:
 Your next project is to recreate a sequence from a film shot by shot. It will be due in class on TBD. You can choose from:
