@@ -1,9 +1,6 @@
 ##### Tuesday October 22
 * Hitchcock Storyboard Discussion + look at any footage in process
 * Screening: Cinematography 
-* Hitchcock Project Studio
-
-##### Resources:
 
 
 ###### Assignment:
