@@ -1,5 +1,6 @@
 ##### Tuesday November 5
 * Project 3 - Hitchcock Recreation Screening + Critique
+* Screening: Film as Design Object
 
 ##### Resources:
 
