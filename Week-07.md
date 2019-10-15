@@ -8,5 +8,5 @@
 
 ###### Assignment:
 For next class
-1. Continue shooting your project. 
+1. Shoot or continue shooting your project! 
 2. Come to class next week with footage to screen + edit.
