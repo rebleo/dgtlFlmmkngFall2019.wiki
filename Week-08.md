@@ -1,6 +1,6 @@
 ##### Tuesday October 29
 * Screen + discuss in process footage
-* Editing Studio
+* Hitchcock recreation studio
 
 
 ###### Assignment:
