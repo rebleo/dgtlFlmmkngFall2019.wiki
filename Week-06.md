@@ -13,6 +13,7 @@ For next class
 2. Parse / Annotate the scene shot by shot. Take notes, and/or screenshots 
 3. Schedule your production based on your above research. Organize your actors, locations, costumes, equipment rentals, etc. Confirm [call times w/ yr crew](https://www.google.com/search?hl=en&q=call%20time%20film). Take notes!
 3. Based on the above details - create a storyboard + shooting script. We will discuss these in class. As you will be graded on all aspects of your productions / projects moving forward: let's put a bit more effort into these storyboards this time y'all.
+4. Begin shooting your project. Even if you do not have access to your actors. Think of atmospheric shots you can do on your own of your location (eg the shower shots from Pyscho or the back of the train shot from Strangers). They can be test shots for the lighting or the sound.
 
 ##### Resources:
 * I found the films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films via a pay portal (I know Strangers... is on Netflix) - watch them there. 
