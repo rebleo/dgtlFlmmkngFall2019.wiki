@@ -1,5 +1,6 @@
 ##### Tuesday October 29
 * Screen + discuss in process footage
+* Making Titles in Premiere
 * Hitchcock recreation studio
 
 
