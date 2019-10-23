@@ -4,7 +4,6 @@
 
 ###### [Class Notes](https://github.com/rebleo/dgtlFlmmkngFall2019/blob/master/week07.pdf)
 ###### Assignment:
-For next class
-1. Shoot or continue shooting your project! 
+1. Shoot or continue shooting your Hitchcock project! 
 2. Come to class next week with footage to screen + edit.
 
