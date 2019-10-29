@@ -1,7 +1,6 @@
 ##### Tuesday November 26
-* 
-
-##### Resources:
+* Screen + discuss in process finals
+* Work on final projects
 
 
 ###### Assignment:
