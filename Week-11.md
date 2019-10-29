@@ -1,6 +1,6 @@
 ##### Tuesday November 19
 * Final Project Pitch Discussion
-* Screening: Documentary Practice
+* Screening: Film as Design Object
 
 
 ###### Assignment:
