@@ -1,6 +1,4 @@
 ##### Tuesday November 26
-* Screen + discuss in process finals
+* Screen + discuss rough cuts!
 * Work on final projects
 
-
-###### Assignment:
