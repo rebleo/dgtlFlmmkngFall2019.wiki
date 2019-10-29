@@ -1,5 +1,6 @@
 ##### Tuesday November 19
 * Final Project Pitch Discussion
+* Screening: Documentary Practice
 
 
 ###### Assignment:
