@@ -18,6 +18,5 @@ theClass = ["Sabeha", "Joy ❀", "* Evan", "Zainub ⭐", "Xavier","Stephany","Di
 * Ve ☺︎
 * Randolf
 * Tsering😎
-* Anjum
 * Timothy
 * Joshua 🌌
