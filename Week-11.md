@@ -1,6 +1,7 @@
 ##### Tuesday November 19
 * Final Project Pitch Discussion
 * Screening: Film as Design Object
+* Movie Magic - playing with pixels in Adobe Premiere
 
 
 ###### Assignment:
