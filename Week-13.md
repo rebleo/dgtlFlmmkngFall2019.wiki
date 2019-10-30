@@ -9,5 +9,8 @@
   * Ve
   * May
 
+###### Assignment:
+* Continue work on your final project. Come to class next week with a rough cut for our final screening + critique.
+
 
 
