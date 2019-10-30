@@ -1,4 +1,13 @@
 ##### Tuesday December 3
-* Screen + discuss rough cuts!
+* Screen projects in process:
+  * Tova
+  * Sabeha
+  * Joshua
+  * Juan
+  * Xavier
+  * Diana
+  * Ve
+  * May
+
 
 
