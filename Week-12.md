@@ -1,4 +1,4 @@
-##### Tuesday November 19
+##### Tuesday November 26
 * Screen projects in process
 * Final Project Studio
 
