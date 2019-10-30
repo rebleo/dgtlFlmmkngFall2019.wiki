@@ -1,5 +1,5 @@
 ##### Tuesday November 26
-* Screen projects in process
+* Screen projects in process:
   * Sally
   * Joy
   * Zainub
