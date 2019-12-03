@@ -2,3 +2,20 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Keep in mind, vimeo takes time to process your video data so give yourself ample time in advance!
 
 ##### Final Projects
+* Sabeha
+* Joy
+* Evan Anggono
+* Zainub
+* Xavier
+* Stephany
+* Diana
+* Tovah
+* Juan
+* Kyaw
+* May
+* Sally
+* Ve 
+* Randolf
+* Tsering
+* Timothy
+* Joshua 
