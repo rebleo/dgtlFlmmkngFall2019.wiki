@@ -4,7 +4,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 ##### Final Projects
 * Sabeha
 * Joy
-* Evan Anggono
+* Evan 
 * Zainub
 * Xavier
 * Stephany
