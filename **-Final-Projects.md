@@ -1,1 +1,2 @@
-You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link below before Tuesday December 17 at 11:59pm. Keep in mind, vimeo takes time to process your video data so give yourself ample time in advance!
+You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link below before Tuesday December 17 at 11:59pm. 
+* Keep in mind, vimeo takes time to process your video data so give yourself ample time in advance!
