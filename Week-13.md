@@ -1,7 +1,7 @@
 ##### Tuesday December 3
 * Work on final projects
 
-###### Assignment:
+###### Assignment - Final Project:
 * Continue work on your final project. Finish a rough cut for our final critique next week.
 * Export your rough cut + come to class prepared to copy the .MOV file for our last screening + critique next class.
 *** 
