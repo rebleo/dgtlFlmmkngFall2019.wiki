@@ -19,5 +19,5 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Ve 
 * Randolf
 * Tsering
-* Timothy -[[BROKEN HEART](https://vimeo.com/379137568)]
+* Timothy -[Broken Heart Short Film](https://vimeo.com/379137568)
 * Joshua 
