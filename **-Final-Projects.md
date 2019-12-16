@@ -18,6 +18,6 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Sally
 * Ve 
 * Randolf
-* Tsering
+* Tsering - [The Last Chicken] (https://vimeo.com/379816925)
 * Timothy -[Broken Heart Short Film](https://vimeo.com/379137568)
 * Joshua 
