@@ -8,7 +8,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Joy
 * Evan 
 * Zainub
-* Xavier
+* Xavier - [La Confiture](https://vimeo.com/380129397)
 * Stephany
 * Diana
 * Tovah
