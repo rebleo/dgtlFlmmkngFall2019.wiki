@@ -12,7 +12,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Stephany
 * Diana
 * Tovah
-* Juan
+* Juan - [The Client](https://vimeo.com/380109937)
 * Kyaw
 * May
 * Sally - [STUFFED](https://vimeo.com/379914889)
