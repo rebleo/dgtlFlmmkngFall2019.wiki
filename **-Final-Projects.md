@@ -4,7 +4,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 
 ##### Final Projects
 * Rebecca - [My Great Final Project Dot Mov]()
-* Sabeha
+* Sabeha - [Portraitures](https://vimeo.com/380097999)
 * Joy
 * Evan 
 * Zainub
