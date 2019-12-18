@@ -10,7 +10,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * Zainub
 * Xavier - [La Confiture](https://vimeo.com/380129397)
 * Stephany
-* Diana
+* Diana ~ {_Pray_}   ~  (https://vimeo.com/380163451)
 * Tovah
 * Juan - [The Client](https://vimeo.com/380109937)
 * Kyaw
