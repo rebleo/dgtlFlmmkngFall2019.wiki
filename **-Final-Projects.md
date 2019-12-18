@@ -17,7 +17,7 @@ You will upload your **final** edit to [Vimeo](https://vimeo.com/) + post a link
 * May
 * Sally - [STUFFED](https://vimeo.com/379914889)
 * Ve 
-* Randolf - [Big World](https://vimeo.com/380163040
+* Randolf - [Big World](https://vimeo.com/380163040)
 * Tsering - [The Last Chicken](https://vimeo.com/379816925)
 * Timothy -[Broken Heart Short Film](https://vimeo.com/379137568)
 * Joshua - [Peace](https://vimeo.com/380137524)
